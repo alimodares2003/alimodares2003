@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ali Modarres</h1>
-<h3 align="center">A Software Engineer with 8+ years of experience building commercial software, distributed systems, microservices, and scalable backend platforms</h3>
+<h3 align="center">Somewhere between the JVM, a goroutine, and a PostgreSQL query planner. Obsessed with latency, concurrency, reliability, and a little too curious about AI.</h3>
 
 - 📫 How to reach me **aliimodarres@gmail.com**
 
